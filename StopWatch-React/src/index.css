@@ -1,0 +1,78 @@
+body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 90vh;
+  background-color: rgba(211, 211, 211, 0.973);
+}
+
+.title{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2.5rem;
+  color: rgb(63, 63, 63);
+  background-color: whitesmoke;
+  text-align: center;
+  padding: 10px;
+  border: none;
+  border-radius: 100px;
+  box-shadow: 10px 10px 20px;
+}
+.stopwatch{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  box-shadow: 10px 10px 20px;
+  border-radius: 50px;
+  background-color: white;
+  padding: 30px;
+}
+
+.display{
+  font-size: 5rem;
+  font-family: monospace;
+  font-weight: 500;
+  color: rgb(63, 63, 63);
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.521);
+  margin-bottom: 25px;
+}
+.display sub{
+  font-size: 2.5rem;
+  vertical-align: baseline;
+  margin-left: 5px;
+  color: rgb(100, 100, 100);
+}
+
+.controls button{
+  font-size: 1.5rem;
+  font-weight: 500;
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 1px 1px 5px;
+  min-width: 125px;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.5s ease;
+}
+
+.start-button{
+  background-color: rgb(10, 148, 10);
+}
+.start-button:hover{
+  background-color: rgba(13, 182, 13, 0.767);
+}
+.stop-button{
+  background-color: rgb(180, 19, 19);
+}
+.stop-button:hover{
+  background-color: rgba(180, 19, 19, 0.767);
+}
+.reset-button{
+  background-color: rgb(19, 49, 180);
+}
+.reset-button:hover{
+  background-color: rgba(19, 49, 180, 0.767);
+}
